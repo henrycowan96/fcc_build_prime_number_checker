@@ -1,0 +1,15 @@
+{
+  "name": "build-a-prime-number-checker-module",
+  "version": "1.0.0",
+  "description": "Function that takes a number as an argument and returns true if it is prime or false otherwise.",
+  "keywords": [
+    "isPrime"
+  ],
+  "license": "MIT",
+  "author": "Henry Cowan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.index.js"
+  }
+}
